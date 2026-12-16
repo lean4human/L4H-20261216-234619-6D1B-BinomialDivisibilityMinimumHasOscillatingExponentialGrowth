@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234619-6D1B-BinomialDivisibilityMinimumHasOscillatingExponentialGrowth",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "02e6e8bea128daae6b860dd485765e41583385515c9fbac85474701ef67875a0",
+      "source": {
+        "revision": "f9e33c381de38c186ca8901e286a7c47cd985940",
+        "path": "README.md",
+        "sha256": "7689df78764582ced788f7b7eac8141dd3124afb3b5de445123e496312cd0d8a",
+        "authors": [
+          "Stijn Cambie"
+        ],
+        "locator": "Opening paragraph, second proposed exponential behavior, with exponential upper and lower bounds and no limit for the normalized logarithm.",
+        "prior_credit": "Erdős and Selfridge introduced the minimum. Cambie proposed this alternative exponential behavior. The displayed subexponential estimate bounds the logarithm divided by the index above by a quantity tending to zero. The minimum is at least twice the index, so this refutes a positive exponential rate. 埃尔德什和塞尔弗里奇提出此最小值问题。坎比提出这一可能的振荡情形。该定理给出次指数上界，使最小值的对数除以指标的商有一个趋于零的上界。最小值至少为指标的两倍，因此正指数增长率不成立。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there real constants $0<a<b$ such that $a\\le\\log(n_k)/k\\le b$ for all sufficiently large $k$, while $\\log(n_k)/k$ has no limit in $\\mathbb{R}$?",
+          "title": "Exponential growth without a limiting rate for the binomial divisibility minimum",
+          "value": "This tests the proposed behavior in which two exponential bounds hold but the normalized logarithm does not converge."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $0<a<b$，使得对一切充分大的 $k$ 都有 $a\\le\\log(n_k)/k\\le b$，且 $\\log(n_k)/k$ 在 $\\mathbb{R}$ 中没有极限？",
+          "title": "二项式整除最小值能否按指数增长而没有极限增长率",
+          "value": "检验题源明确提出的一种情形，即指数上下界同时成立而归一化对数不收敛。"
+        }
+      }
+    }
+  }
 }
